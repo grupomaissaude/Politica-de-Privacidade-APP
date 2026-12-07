@@ -1,6 +1,6 @@
 # Política de Privacidade - Mais Saude
 
-**Última atualização**: 29 de setembro de 2026
+**Última atualização**: 7 de dezembro de 2026
 
 ## 1. Introdução
 
@@ -22,6 +22,14 @@ Os dados coletados são usados para identificação do usuário, autenticação,
 
 ### 2.1 Informações fornecidas por você:
 - CPF e data de nascimento (para entrar no aplicativo e verificar sua identidade)
+- **Na contratação do plano pelo aplicativo**: nome completo, CPF, data de nascimento, telefone, e-mail, endereço (CEP, rua, número, complemento, bairro, cidade e estado) e o plano escolhido. O endereço pode ser preenchido a partir do CEP pelo serviço público ViaCEP, que recebe apenas o CEP digitado
+- **Na renovação ou na troca de plano (upgrade) pelo aplicativo**: o plano escolhido e a forma de pagamento
+
+### 2.1.1 Pagamentos pelo aplicativo:
+A contratação, a renovação e o upgrade podem ser pagos com **Pix** ou **cartão de crédito**.
+- **Cartão de crédito**: o número do cartão, o nome impresso, a validade e o código de segurança (CVV) são enviados por conexão criptografada (HTTPS) à instituição de pagamento que processa a cobrança (seção 4.1). **Não armazenamos** o número completo do cartão nem o código de segurança: guardamos apenas a bandeira, os últimos dígitos, o número de parcelas e o resultado da cobrança, para identificar o pagamento e atender você
+- **Pix**: geramos o código Pix pela instituição de pagamento e guardamos a situação do pagamento (pendente, pago ou expirado)
+- Guardamos o histórico das compras feitas pelo aplicativo (plano, valor, data, forma de pagamento e situação)
 
 ### 2.2 Informações do seu cadastro e contrato (vindas dos nossos sistemas):
 Ao entrar, o aplicativo recebe e exibe os dados que já constam no seu cadastro:
@@ -73,6 +81,7 @@ Utilizamos suas informações para:
 - Mostrar histórico de descontos comerciais utilizados
 - Gerenciar e cadastrar dependentes do plano de descontos, incluindo a conferência do documento do dependente
 - Informar a situação do seu contrato (por exemplo, assinatura pendente, pagamento ou renovação)
+- Permitir a contratação, a renovação e a troca de plano (upgrade) pelo aplicativo e processar os pagamentos com Pix ou cartão de crédito
 - Enviar notificações push sobre promoções, avisos importantes e atualizações do serviço
 - Fornecer informações sobre seu plano de descontos contratado
 - Medir o uso do aplicativo e melhorar a experiência do usuário e suas funcionalidades
@@ -123,6 +132,8 @@ Suas informações podem ser compartilhadas apenas com:
 | Umami (ferramenta de estatísticas hospedada por nós) | Estatísticas de uso do aplicativo | Dados de uso, informações do dispositivo, identificador aleatório de visitante, identificador interno do contrato, situação do plano |
 | Expo (serviço de notificações), Apple (APNs) e Google (Firebase Cloud Messaging) | Entrega de notificações push | Token de notificação e conteúdo da notificação |
 | Autentique | Assinatura eletrônica do contrato | Dados do contrato, informados diretamente na plataforma de assinatura quando você abre o link |
+| Instituições de pagamento (Sicredi ou Cielo para cartão de crédito; AbacatePay para Pix) | Processar os pagamentos de contratação, renovação e upgrade feitos pelo aplicativo | Dados do cartão (número, nome impresso, validade e código de segurança), valor, número de parcelas e, quando exigido pela instituição, nome, CPF, e-mail e telefone do pagador |
+| ViaCEP (serviço público de consulta de CEP) | Preencher o endereço a partir do CEP na contratação | Apenas o CEP digitado |
 
 **Nunca enviamos** CPF, nome, e-mail, telefone ou data de nascimento às ferramentas de estatísticas.
 
@@ -233,6 +244,8 @@ Mantemos seus dados apenas pelo tempo necessário para:
 
 Prazos específicos:
 - **Foto do documento do dependente**: descartada logo após a conferência; não é armazenada
+- **Dados do cartão de crédito**: o número completo e o código de segurança não são armazenados; a bandeira, os últimos dígitos e o resultado da cobrança ficam junto com o registro do pagamento, pelo prazo legal
+- **Pagamentos e compras**: mantidos pelo prazo exigido pela legislação fiscal e de defesa do consumidor (normalmente 5 anos)
 - **Resultado da conferência do documento**: mantido enquanto o contrato estiver ativo e pelo prazo legal após o cancelamento
 - **Dados de uso (estatísticas)**: mantidos pelo período configurado nas ferramentas de estatísticas e depois excluídos
 - **Token de notificações e identificador do dispositivo**: enquanto o aparelho estiver registrado; são substituídos ao entrar em outro aparelho
@@ -243,7 +256,21 @@ Após o cancelamento do plano, seus dados serão:
 2. Anonimizados para fins estatísticos (sem identificação pessoal)
 3. Excluídos de forma segura e irreversível após o prazo legal
 
-Você pode solicitar a exclusão antecipada de seus dados, sujeito às obrigações legais de retenção.
+Você pode solicitar a exclusão antecipada de seus dados, sujeito às obrigações legais de retenção. Veja como em [Como excluir sua conta](#como-excluir-sua-conta).
+
+## Como excluir sua conta
+
+Para pedir a exclusão da sua conta no aplicativo **Cartão Mais Saúde** (Mais Saude) e dos seus dados:
+
+1. Entre em contato pelo e-mail **contato@cartaoms.com.br** ou pelo WhatsApp **(51) 98160-3450**
+2. Informe seu nome completo e CPF e diga que deseja excluir sua conta e seus dados
+3. Confirmaremos sua identidade e responderemos em até 15 dias
+
+**O que é excluído**: o acesso ao aplicativo, os dados de cadastro que não precisam ser guardados por lei (telefone, e-mail e endereço), os dependentes cadastrados pelo aplicativo, o histórico de descontos utilizados, as notificações, o token de notificações e o identificador do dispositivo, e os dados de uso (estatísticas) vinculados à sua conta.
+
+**O que é mantido por obrigação legal**: o contrato, os registros de pagamento (incluindo a bandeira e os últimos dígitos do cartão) e os documentos fiscais, pelo prazo exigido em lei (normalmente 5 anos, seção 9). Depois desse prazo, esses dados são excluídos ou anonimizados. O número completo do cartão e o código de segurança nunca ficam armazenados conosco.
+
+Os dados guardados no aparelho são apagados ao sair da conta ou ao desinstalar o aplicativo.
 
 ## 10. Menores de Idade
 
@@ -272,9 +299,8 @@ A versão mais recente sempre estará disponível neste endereço, identificada 
 
 Para questões sobre privacidade, exercício de direitos ou dúvidas sobre esta política:
 
-- **E-mail**: centraldeatendimento@maiscentroclinico.com.br
-- **Telefone**: 0800 661 1307
-- **WhatsApp**: (51) 98474-3650
+- **E-mail**: contato@cartaoms.com.br
+- **WhatsApp**: (51) 98160-3450
 - **Endereço**: Rua Tristão Monteiro, 260 - São José, Tramandaí - RS
 
 **Encarregado de Dados (DPO)**: Jonatan de Almeida Grassi  
@@ -286,7 +312,7 @@ Prazo de resposta: até 15 dias a partir do recebimento da solicitação.
 
 O tratamento de seus dados pessoais é realizado com base nas seguintes hipóteses legais previstas na LGPD:
 
-- **Execução de contrato** (Art. 7º, V): para fornecer os serviços do Cartão Mais Saude, incluindo login, cartão digital, histórico de descontos, gestão e cadastro de dependentes
+- **Execução de contrato** (Art. 7º, V): para fornecer os serviços do Cartão Mais Saude, incluindo login, cartão digital, histórico de descontos, gestão e cadastro de dependentes, contratação, renovação e upgrade do plano e o processamento dos pagamentos
 - **Cumprimento de obrigação legal** (Art. 7º, II): para atender requisitos fiscais e regulatórios comerciais
 - **Legítimo interesse** (Art. 7º, IX): para medir o uso e melhorar o aplicativo, garantir a segurança e prevenir fraudes, incluindo a conferência do documento do dependente
 - **Consentimento** (Art. 7º, I): para notificações push, uso da câmera para a foto do documento e desbloqueio por biometria. Você pode revogá-lo nas configurações do aparelho ou do aplicativo
